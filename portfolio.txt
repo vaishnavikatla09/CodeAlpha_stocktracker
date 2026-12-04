@@ -1,0 +1,3 @@
+AAPL: 10 shares
+TSLA: 5 shares
+Total investment: $3050
